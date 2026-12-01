@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">setexponent</string>
+    <string name="module_description">Pick media from the gallery on the capture screen and send it through the normal upload flow.</string>
+</resources>

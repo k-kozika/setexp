@@ -1,0 +1,13 @@
+[versions]
+agp = "9.4.1"
+libxposed = "102.0.0"
+dexkit = "2.3.0"
+dexlib2 = "2.5.2"
+
+[libraries]
+libxposed-api = { group = "io.github.libxposed", name = "api", version.ref = "libxposed" }
+dexkit = { group = "org.luckypray", name = "dexkit", version.ref = "dexkit" }
+dexlib2 = { group = "org.smali", name = "dexlib2", version.ref = "dexlib2" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
